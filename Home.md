@@ -6,7 +6,7 @@
 
 ## 現在の最新版
 
-- **v2.1d**（プレビュー版）— [GitHub Releases](https://github.com/nekomimi0128/34OS/releases) からダウンロードできます
+- 最新の開発版は **v2.1e**（プレビュー版、Secure Boot 対応）。[GitHub Releases](https://github.com/nekomimi0128/34OS/releases) の Latest です
 - 正式リリース **v2.2「TopNumber」** は **2026年12月25日** 公開予定
 
 ## 目次
